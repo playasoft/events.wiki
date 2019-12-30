@@ -5,12 +5,15 @@
 - Ignition intake form
 - User list
 - Org chart
+- G Suite account creation and disabling
 
 ## What do people want?
 - Automatically notify department leads of new volunteers
 - Send volunteers a confirmation after submitting information
 - Onboarding information about ignition and the organization
 - Department-specific information in onboarding emails
+- IT: Automation of Google account creation, disabling (after roll-off), and deletion w/ data being saved 1st (2 years after last use)
+- Many other requirements documented in this [Apo User List Requirements](https://docs.google.com/document/d/1pNKrXa2bRWfuIIZd24LIIyYbbQNDTf5SJfHrPxTff2k/) doc
 - Passing on departmental culture
   - Asking department leads what went well
   - Asking what went wrong
