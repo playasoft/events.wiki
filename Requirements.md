@@ -12,7 +12,11 @@
 - Send volunteers a confirmation after submitting information
 - Onboarding information about ignition and the organization
 - Department-specific information in onboarding emails
-- IT: Automation of Google account creation, disabling (after roll-off), and deletion w/ data being saved 1st (2 years after last use)
+- IT: Google account managment
+  - Creation
+  - Disabling (after roll-off)
+  - Transfer data to replacement users, Shared Drive, or holding (zBoardData) account
+  - Deletion w/ data being saved 1st (2 years after last use)
 - Many other requirements documented in this [Apo User List Requirements](https://docs.google.com/document/d/1pNKrXa2bRWfuIIZd24LIIyYbbQNDTf5SJfHrPxTff2k/) doc
 - Passing on departmental culture
   - Asking department leads what went well
