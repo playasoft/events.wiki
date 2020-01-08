@@ -5,7 +5,7 @@
 - Ignition intake form
 - User list
 - Org chart
-- G Suite account creation and disabling
+- G Suite account creation and disabling (Maybe should be an add-on, as not every organization uses Gmail / G Suite)
 - Department onboarding
 - Keeping track of vendors / business relationships
 
