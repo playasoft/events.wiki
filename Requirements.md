@@ -6,6 +6,8 @@
 - User list
 - Org chart
 - G Suite account creation and disabling
+- Department onboarding
+- Keeping track of vendors / business relationships
 
 ## What do people want?
 - Automatically notify department leads of new volunteers
