@@ -10,6 +10,7 @@
 - Keeping track of vendors / business relationships
 
 ## What do people want?
+- Single sign on for all playasoft projects
 - Automatically notify department leads of new volunteers
 - Send volunteers a confirmation after submitting information
 - Onboarding information about ignition and the organization
