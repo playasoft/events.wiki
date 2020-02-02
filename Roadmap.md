@@ -21,7 +21,7 @@
 
 ### Roles
 - id
-- role
+- name
 - created_at
 - updated_at
 
@@ -35,39 +35,61 @@
 - deleted_at
 
 ### Features
-- ???
+- id
+- name
+- description
 - created_at
 - updated_at
 
 ### Role Features
-- ???
+- id
+- role_id
+- feature_id
 - created_at
 - updated_at
 
 ### Departments
 - id
 - name
-- ???
+- description
+- created_at
+- updated_at
+
+### DepartmentUsers
+- id
+- user_id
+- department_id
 - created_at
 - updated_at
 
 ### Vendors
-- ???
+- id
+- phone
+- department_id
+- service_type
+- contact_name
 - created_at
 - updated_at
 
-### Notes???
-- ???
+### Notes
+- id
+- notable_id
+- notable_type
+- content
 - created_at
 - updated_at
 
 ### Notifications
 - id
-- content
+- name
+- template_location
+- created_at
+- updated_at
 
 ### User Notifications
 - id
 - user_id
+- sent_by
 - notification_id
 - email
 - html_body
