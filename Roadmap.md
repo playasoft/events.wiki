@@ -1,8 +1,10 @@
 # Event Management Todo
 ## Schema
 ### Users
-- id
-- email
+The users table stores all of the basic user account information required for logging in. This table does not include optional information like full names and phone numbers.
+
+- id (auto-incrementing, primary key)
+- email (unique)
 - password
 - created_at
 - updated_at
@@ -11,8 +13,9 @@
 - reset_token
 
 ### User Data
-- id
-- user_id
+This table contains all of the user data that may optionally be associated with a user account. All of these fields are nullable except user_id.
+
+- user_id (foreign key, users table)
 - full_name
 - preferred_name
 - phone
